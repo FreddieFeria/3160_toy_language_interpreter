@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="3160_toy_language_interpreter/3160_toy_language_interpreter.vcxproj" />
+</Solution>
